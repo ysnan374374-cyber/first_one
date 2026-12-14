@@ -1,0 +1,11 @@
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\bin\Debug\واجب lact1.exe.config
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\bin\Debug\واجب lact1.exe
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\bin\Debug\واجب lact1.pdb
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\obj\Debug\واجب lact1.csproj.AssemblyReference.cache
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\obj\Debug\واجب lact1.csproj.SuggestedBindingRedirects.cache
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\obj\Debug\واجب_lact1.Form1.resources
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\obj\Debug\واجب_lact1.Properties.Resources.resources
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\obj\Debug\واجب lact1.csproj.GenerateResource.cache
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\obj\Debug\واجب lact1.csproj.CoreCompileInputs.cache
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\obj\Debug\واجب lact1.exe
+C:\Users\Engineer_OSAMA\Desktop\c++\واجب lact1\واجب lact1\obj\Debug\واجب lact1.pdb
